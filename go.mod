@@ -1,4 +1,4 @@
-module github.com/coevin/tau-plugins/todos
+module github.com/taucentral/todos
 
 go 1.25.0
 
