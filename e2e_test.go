@@ -27,7 +27,7 @@ import (
 	"testing"
 	"time"
 
-	tau "github.com/coevin/tau/pkg/tau"
+	tau "github.com/taucentral/tau/pkg/tau"
 )
 
 // capturingClient is a minimal LLMClient that scripts a fixed sequence

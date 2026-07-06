@@ -31,7 +31,7 @@ import (
 
 	"github.com/invopop/jsonschema"
 
-	tau "github.com/coevin/tau/pkg/tau"
+	tau "github.com/taucentral/tau/pkg/tau"
 )
 
 // TodosTool is the `todos` HeadlessTool. It is stateless; all state lives

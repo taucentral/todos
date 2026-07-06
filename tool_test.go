@@ -26,7 +26,7 @@ import (
 	"sync"
 	"testing"
 
-	tau "github.com/coevin/tau/pkg/tau"
+	tau "github.com/taucentral/tau/pkg/tau"
 )
 
 // newTempCwd creates a fresh temp directory and registers t.Cleanup to

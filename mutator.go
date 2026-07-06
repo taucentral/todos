@@ -21,7 +21,7 @@ import (
 	"context"
 	"log"
 
-	tau "github.com/coevin/tau/pkg/tau"
+	tau "github.com/taucentral/tau/pkg/tau"
 )
 
 // TodosSurfaceMutator is the surface (system-prompt-injecting) middleware

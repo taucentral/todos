@@ -26,7 +26,7 @@
 package todos
 
 import (
-	tau "github.com/coevin/tau/pkg/tau"
+	tau "github.com/taucentral/tau/pkg/tau"
 )
 
 // Plugin is the handle returned by New. It carries the configuration
